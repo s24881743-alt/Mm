@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Free Fire Character Guide</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0b1220;
+    color: #e5e7eb;
+}
+header {
+    background: #020617;
+    padding: 15px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    background: #020617;
+    padding-bottom: 10px;
+}
+nav button {
+    background: #1e293b;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+nav button:hover {
+    background: #38bdf8;
+    color: black;
+}
+section {
+    display: none;
+    padding: 25px;
+    max-width: 900px;
+    margin: auto;
+}
+section.active {
+    display: block;
+}
+h2 {
+    color: #38bdf8;
+}
+.combo, .spot {
+    background: #020617;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+.character {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 10px 0;
+}
+.icon {
+    width: 40px;
+    height: 40px;
+    background: #1e293b;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    color: #94a3b8;
+}
+footer {
+    text-align: center;
+    padding: 15px;
+    color: #94a3b8;
+}
+</style>
+</head>
+<body>
+
+<header>Free Fire Character Guide</header>
+
+<nav>
+<button onclick="showPage('home')">Home</button>
+<button onclick="showPage('combos')">Character Combos</button>
+<button onclick="showPage('csrank')">CS Rank Spots</button>
+</nav>
+
+<section id="home" class="active">
+<h2>Welcome</h2>
+<p>This website helps Free Fire players improve gameplay using the best character combinations and CS Rank strategies.</p>
+</section>
+
+<section id="combos">
+<h2>Best Character Combinations</h2>
+<div class="combo">
+<h3>🔥 Rush Gameplay Combo</h3>
+<div class="character"><div class="icon">Logo</div>Tatsuya – Rebel Rush</div>
+<div class="character"><div class="icon">Logo</div>Jota – Sustained Raids</div>
+<div class="character"><div class="icon">Logo</div>Kelly – Dash</div>
+<div class="character"><div class="icon">Logo</div>Hayato – Bushido</div>
+</div>
+</section>
+
+<section id="csrank">
+<h2>CS Rank Spots</h2>
+<div class="spot"><h3>Factory Area</h3><p>High loot rush zone.</p></div>
+<div class="spot"><h3>Clock Tower Houses</h3><p>Safe defensive spot.</p></div>
+</section>
+
+<footer>© Free Fire Character Guide</footer>
+
+<script>
+function showPage(id) {
+    document.querySelectorAll("section").forEach(sec => sec.classList.remove("active"));
+    document.getElementById(id).classList.add("active");
+}
+</script>
+
+</body>
+</html>
